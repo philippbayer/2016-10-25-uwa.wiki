@@ -1,0 +1,1 @@
+First, you pick a decent github name. It helps if your name is associated with a famous coffee brand.
